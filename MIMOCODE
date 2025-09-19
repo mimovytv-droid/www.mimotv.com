@@ -1,0 +1,80 @@
+<!DOCTYPE html>
+<html lang="vi">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Quảng Bá Sản Phẩm</title>
+  <script src="https://cdn.tailwindcss.com"></script>
+</head>
+<body class="bg-gray-50 text-gray-800">
+
+  <!-- Header -->
+  <header class="bg-green-600 text-white p-4 shadow-md">
+    <div class="container mx-auto flex justify-between items-center">
+      <h1 class="text-2xl font-bold">Liên Hoa Group</h1>
+      <nav>
+        <a href="#gioithieu" class="px-3 hover:underline">Giới thiệu</a>
+        <a href="#sanpham" class="px-3 hover:underline">Sản phẩm</a>
+        <a href="#lienhe" class="px-3 hover:underline">Liên hệ</a>
+      </nav>
+    </div>
+  </header>
+
+  <!-- Banner -->
+  <section class="relative bg-cover bg-center h-[500px]" style="background-image: url('https://source.unsplash.com/1200x500/?tea,herbal');">
+    <div class="absolute inset-0 bg-black/50 flex flex-col justify-center items-center text-center text-white p-6">
+      <h2 class="text-4xl font-bold mb-4">Trà Hoàn Ngọc 7 Nga</h2>
+      <p class="text-lg mb-6">Thức uống thảo dược tự nhiên – bảo vệ sức khỏe gia đình bạn</p>
+      <a href="#lienhe" class="bg-green-500 hover:bg-green-700 text-white px-6 py-3 rounded-lg shadow-lg font-semibold">Mua Ngay</a>
+    </div>
+  </section>
+
+  <!-- Giới thiệu -->
+  <section id="gioithieu" class="py-16 container mx-auto px-6">
+    <h3 class="text-3xl font-bold text-center mb-8">Vì sao chọn sản phẩm của chúng tôi?</h3>
+    <div class="grid md:grid-cols-3 gap-8">
+      <div class="bg-white p-6 rounded-xl shadow hover:shadow-lg transition">
+        <h4 class="text-xl font-semibold mb-3">100% Tự nhiên</h4>
+        <p>Sản phẩm được chiết xuất từ lá Hoàn Ngọc, hoàn toàn tự nhiên, an toàn cho sức khỏe.</p>
+      </div>
+      <div class="bg-white p-6 rounded-xl shadow hover:shadow-lg transition">
+        <h4 class="text-xl font-semibold mb-3">Hỗ trợ sức khỏe</h4>
+        <p>Giúp thanh lọc cơ thể, tăng cường đề kháng và mang lại giấc ngủ ngon.</p>
+      </div>
+      <div class="bg-white p-6 rounded-xl shadow hover:shadow-lg transition">
+        <h4 class="text-xl font-semibold mb-3">Thương hiệu uy tín</h4>
+        <p>Liên Hoa Group với hơn 10 năm nghiên cứu và phát triển sản phẩm dược liệu.</p>
+      </div>
+    </div>
+  </section>
+
+  <!-- Sản phẩm -->
+  <section id="sanpham" class="bg-green-50 py-16">
+    <div class="container mx-auto px-6 text-center">
+      <h3 class="text-3xl font-bold mb-8">Hình ảnh sản phẩm</h3>
+      <div class="grid md:grid-cols-3 gap-6">
+        <img src="https://source.unsplash.com/400x400/?tea,packaging" alt="Sản phẩm" class="rounded-xl shadow-md hover:scale-105 transition">
+        <img src="https://source.unsplash.com/400x400/?herbal,tea" alt="Sản phẩm" class="rounded-xl shadow-md hover:scale-105 transition">
+        <img src="https://source.unsplash.com/400x400/?green-tea,leaf" alt="Sản phẩm" class="rounded-xl shadow-md hover:scale-105 transition">
+      </div>
+    </div>
+  </section>
+
+  <!-- Liên hệ -->
+  <section id="lienhe" class="py-16 container mx-auto px-6">
+    <h3 class="text-3xl font-bold text-center mb-8">Liên hệ đặt hàng</h3>
+    <form class="max-w-lg mx-auto bg-white p-6 rounded-xl shadow-md space-y-4">
+      <input type="text" placeholder="Họ và tên" class="w-full border p-3 rounded">
+      <input type="email" placeholder="Email" class="w-full border p-3 rounded">
+      <textarea placeholder="Lời nhắn" class="w-full border p-3 rounded"></textarea>
+      <button type="submit" class="bg-green-600 hover:bg-green-700 text-white px-6 py-3 rounded-lg w-full">Gửi Liên Hệ</button>
+    </form>
+  </section>
+
+  <!-- Footer -->
+  <footer class="bg-green-600 text-white p-6 text-center">
+    <p>&copy; 2025 Liên Hoa Group. All rights reserved.</p>
+  </footer>
+
+</body>
+</html>
